@@ -368,3 +368,5 @@ footer .zim { height: 110px; }
 }
 @media (prefers-reduced-motion: reduce) { .wsb-cast img { transition: none; } }
 .wsb-page[hidden] { display: none !important; }
+.depth-nmd .splash { border-color: rgba(255,176,77,.9); background: rgba(255,140,50,.22); } /* sparks of dragon fire */
+@media (min-width: 1000px) { .games { grid-template-columns: repeat(3, 1fr); gap: 24px; } } /* three games in one row */
